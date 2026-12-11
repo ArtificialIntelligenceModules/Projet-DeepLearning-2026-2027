@@ -1,8 +1,8 @@
 # READBACK — jeu de base
 
 Paires (clairance du contrôleur, collationnement du pilote) tirées du corpus UWB-ATCC, avec leurs transcriptions
-de référence (humaines) et leurs transcriptions Whisper. Le sujet du projet décrit les champs (section 2.3),
-les labels (sections 2.4 et 2.5) et les règles d'usage.
+de référence (humaines) et leurs transcriptions Whisper. Le sujet du projet décrit les champs (section 3.3),
+les labels (section 4) et les règles d'usage.
 
 Fichiers : `train.jsonl`, `val.jsonl`, `test.jsonl` (une paire par ligne, UTF-8). Liens directs, par exemple
 pour votre `get_base.py` :
